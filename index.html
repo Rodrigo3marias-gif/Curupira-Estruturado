@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecos da Floresta: Missão Curupira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer" class="screen">
+        <div id="game">
+            <div id="player" class="idle-down"></div>
+            <div id="npc"></div>
+            
+            <div id="dialogueBox" style="display: none;">
+                <p id="dialogueText"></p>
+                <small class="blink">Pressione ESPAÇO</small>
+            </div>
+
+            <div id="curiosityBox" style="display: none;">
+                <div id="curiosityTitle"></div>
+                <p id="curiosityText"></p>
+                <div id="curiosityProgress"></div>
+            </div>
+        </div>
+        
+        <div id="statusPanel">
+            <div id="coinCounter">📝 Anotações: 0/0</div>
+            <div id="curiosityCounter">🌱 Curiosidades: 0/0</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
